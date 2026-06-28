@@ -375,7 +375,7 @@ async function handleApi(request, response, url) {
   if (request.method === "GET" && url.pathname === "/api/health") {
     return sendJson(response, 200, {
       ok: true,
-      app: "0628-timesaver",
+      app: "inloop",
       version: "0.1.0",
       dataDir,
       publicDir,

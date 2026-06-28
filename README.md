@@ -1,12 +1,12 @@
-# InLoop Codex Plugin
+# Inloop Codex Plugin
 
-InLoop is a Codex plugin that opens a bundled local waiting companion while an agent works. It tracks the active collaboration session, shows task review and light rest views, and lets the agent or user mark the session complete.
+Inloop is a Codex plugin that opens a bundled local waiting companion while an agent works. It tracks the active collaboration session, shows task review and light rest views, and lets the agent or user mark the session complete.
 
 ## Install
 
 ```bash
-codex plugin marketplace add LitDino-13/0628-timesaver
-codex plugin add 0628-timesaver@0628-timesaver
+codex plugin marketplace add LitDino-13/Inloop
+codex plugin add inloop@Inloop
 ```
 
 ## Use
@@ -14,7 +14,7 @@ codex plugin add 0628-timesaver@0628-timesaver
 Ask Codex:
 
 ```text
-Start an InLoop session while you work on this task.
+Start an Inloop session while you work on this task.
 ```
 
 The plugin exposes a Timesaver MCP server with tools to:

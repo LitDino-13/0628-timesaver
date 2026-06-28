@@ -82,7 +82,7 @@ async function ensureTimesaver(args = {}) {
   const expectedUrl = `http://127.0.0.1:${requestedPort}`;
   try {
     const info = await health(expectedUrl);
-    if (info.app === "0628-timesaver") {
+    if (info.app === "inloop") {
       return { url: expectedUrl, alreadyRunning: true, dataDir: info.dataDir };
     }
   } catch {
@@ -114,7 +114,7 @@ async function ensureTimesaver(args = {}) {
 
   appProcess.once("exit", (code) => {
     if (code !== 0 && code !== null) {
-      process.stderr.write(`[0628-timesaver] app service exited with code ${code}\n`);
+      process.stderr.write(`[inloop] app service exited with code ${code}\n`);
     }
     appProcess = undefined;
   });

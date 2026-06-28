@@ -5,7 +5,7 @@ description: Use when the user wants Timesaver to open while an agent is collabo
 
 # Agent Timesaver
 
-Use the Timesaver MCP tools to make the waiting period visible to the user through the local InLoop interface.
+Use the Timesaver MCP tools to make the waiting period visible to the user through the local Inloop interface.
 
 ## Start of collaboration
 
@@ -31,7 +31,7 @@ Return the local Timesaver URL only when the user explicitly asks for it, or whe
 The model generation logic has four parts:
 
 1. Current task: compress the user's active objective into `taskLabel`, `goal`, `boundary`, and `currentStage`.
-2. Task steps: convert the work into 3-4 concrete sub-tasks. Each row should be specific to this turn, such as `改 InLoop 主屏布局`, not generic labels like `修改结构` unless the user is actually editing a structure.
+2. Task steps: convert the work into 3-4 concrete sub-tasks. Each row should be specific to this turn, such as `改 Inloop 主屏布局`, not generic labels like `修改结构` unless the user is actually editing a structure.
 3. Risk points: for each sub-task, name the most likely failure mode. Prefer risks tied to current constraints, user feedback, files, data, or execution state.
 4. Acceptance standards: for each sub-task, state the observable condition that lets the user or agent verify completion.
 

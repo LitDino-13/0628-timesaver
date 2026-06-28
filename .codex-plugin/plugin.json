@@ -1,15 +1,15 @@
 {
-  "name": "0628-timesaver",
+  "name": "inloop",
   "version": "0.1.0",
-  "description": "Open InLoop while Codex works, track the active collaboration session, and mark it complete when the agent returns.",
+  "description": "Open Inloop while Codex works, track the active collaboration session, and mark it complete when the agent returns.",
   "author": {
     "name": "dinosaur_13"
   },
   "skills": "./skills/",
   "interface": {
-    "displayName": "InLoop",
+    "displayName": "Inloop",
     "shortDescription": "Open a local waiting companion while Codex works.",
-    "longDescription": "InLoop starts a bundled localhost app for the waiting time during an agent collaboration. Codex can open the page, create an active wait session, update the task model, and mark it complete when the work is ready.",
+    "longDescription": "Inloop starts a bundled localhost app for the waiting time during an agent collaboration. Codex can open the page, create an active wait session, update the task model, and mark it complete when the work is ready.",
     "developerName": "dinosaur_13",
     "category": "Productivity",
     "brandColor": "#2563EB",
@@ -21,10 +21,10 @@
       "Completion handoff"
     ],
     "defaultPrompt": [
-      "Open InLoop.",
-      "Start an InLoop session while you work on this task.",
-      "Update the current InLoop session with the task model.",
-      "Mark the current InLoop session complete."
+      "Open Inloop.",
+      "Start an Inloop session while you work on this task.",
+      "Update the current Inloop session with the task model.",
+      "Mark the current Inloop session complete."
     ]
   },
   "mcpServers": "./.mcp.json"
